@@ -83,7 +83,7 @@
 
 **Рисунок 3.2 — Обновлённая схема архитектуры TimeCapsule с интеграцией Amazon Rekognition**
 
-![architecture-rekognition](images/architecture_rekognition.jpg)
+![architecture-rekognition](images/architecture-rekognition.jpg)
 
 *(Схема инфраструктуры в `eu-central-1`: серверы из `timecapsule-dev-asg` обращаются к API Amazon Rekognition по HTTPS для анализа загруженных в S3 изображений)*
 
