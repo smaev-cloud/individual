@@ -95,7 +95,9 @@
 
 **Рисунок 3.4 — Обновление инстансов в группе Auto Scaling (Instance Refresh) и автоматические теги в S3**
 
-![asg-refresh-s3-tags](images/asg_refresh_s3_tags.png)
+![instance-refresh](images/instance_refresh.png)
+
+![s3-tags](images/s3_tags.png)
 
 *(Скриншот завершённого обновления группы `timecapsule-dev-asg` / тегов `ModerationStatus` и `AutoTags` на загруженном вложении в S3)*
 
